@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="dashboard">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <h2 class="logo">Expense<span>Track</span></h2>
+
+            <nav>
+                <a href="#" class="active">Dashboard</a>
+                <a href="#">Transactions</a>
+                <a href="#">Categories</a>
+                <a href="#">Reports</a>
+                <a href="#">Settings</a>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <header class="header">
+                <div>
+                    <h1>Dashboard</h1>
+                    <p>Welcome back! Here's your financial overview.</p>
+                </div>
+                <button class="profile-btn">My Profile</button>
+            </header>
+
+            <!-- Summary Cards -->
+            <section class="summary-cards">
+
+                <div class="card balance">
+                    <p>Total Balance</p>
+                    <h2>₹85,000</h2>
+                    <span>Available balance</span>
+                </div>
+
+                <div class="card income">
+                    <p>Total Income</p>
+                    <h2>₹1,20,000</h2>
+                    <span>Monthly income</span>
+                </div>
+
+                <div class="card expense">
+                    <p>Total Expenses</p>
+                    <h2>₹35,000</h2>
+                    <span>Monthly expenses</span>
+                </div>
+
+            </section>
+
+            <!-- Transaction Form -->
+            <section class="form-section">
+                <h2>Add Transaction</h2>
+
+                <form class="transaction-form">
+
+                    <div class="form-group">
+                        <label>Title</label>
+                        <input type="text" placeholder="Enter title">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Amount</label>
+                        <input type="number" placeholder="Enter amount">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Transaction Type</label>
+                        <select>
+                            <option>Select type</option>
+                            <option>Income</option>
+                            <option>Expense</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Category</label>
+                        <select>
+                            <option>Select category</option>
+                            <option>Food</option>
+                            <option>Shopping</option>
+                            <option>Travel</option>
+                            <option>Salary</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Date</label>
+                        <input type="date">
+                    </div>
+
+                    <button type="submit" class="add-btn">
+                        + Add Transaction
+                    </button>
+
+                </form>
+            </section>
+
+            <!-- Transaction History -->
+            <section class="history-section">
+
+                <div class="section-header">
+                    <h2>Recent Transactions</h2>
+                    <button class="view-btn">View All</button>
+                </div>
+
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Title</th>
+                                <th>Category</th>
+                                <th>Date</th>
+                                <th>Type</th>
+                                <th>Amount</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td>Office Salary</td>
+                                <td>Salary</td>
+                                <td>26 Dec 2026</td>
+                                <td><span class="income-tag">Income</span></td>
+                                <td class="positive">+₹40,000</td>
+                            </tr>
+
+                            <tr>
+                                <td>Shopping</td>
+                                <td>Personal</td>
+                                <td>24 Dec 2026</td>
+                                <td><span class="expense-tag">Expense</span></td>
+                                <td class="negative">-₹5,000</td>
+                            </tr>
+
+                            <tr>
+                                <td>Food</td>
+                                <td>Restaurant</td>
+                                <td>22 Dec 2026</td>
+                                <td><span class="expense-tag">Expense</span></td>
+                                <td class="negative">-₹2,000</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+            </section>
+
+        </main>
+    </div>
+
+</body>
+</html>
